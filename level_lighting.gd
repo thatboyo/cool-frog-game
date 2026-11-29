@@ -8,7 +8,7 @@ extends CanvasModulate
 ##   0.35 = dim cave
 ##   0.0  = pitch black
 ##
-.
+
 
 @export_range(0.0, 2.0, 0.01) var brightness: float = 1.0:
 	set(value):
