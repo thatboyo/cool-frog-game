@@ -11,7 +11,6 @@
 [ext_resource type="Texture2D" uid="uid://x2alcdqvf8rm" path="res://sprites and stuff/pixil-frame-0 (6).png" id="6_w48qg"]
 [ext_resource type="Texture2D" uid="uid://b5mkrmujymgao" path="res://sprites and stuff/water.png" id="7_272bh"]
 [ext_resource type="Texture2D" uid="uid://i0awfii6w07t" path="res://sprites and stuff/dirt.png" id="7_vivmo"]
-[ext_resource type="AudioStream" uid="uid://yrevg2ev6uhg" path="res://music/8bit-loop-120bpm.mp3" id="8_5vw27"]
 [ext_resource type="Texture2D" uid="uid://bnulkd3oab1hl" path="res://sprites and stuff/Add a heading.png" id="9_4c57u"]
 [ext_resource type="PackedScene" uid="uid://tbm26od1k6mv" path="res://kill.tscn" id="10_4c57u"]
 [ext_resource type="PackedScene" uid="uid://bd6q6cbymg6wd" path="res://lilypad.tscn" id="11_efxa6"]
@@ -478,7 +477,6 @@ position_smoothing_enabled = true
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="player" unique_id=92847256]
 position = Vector2(4, 4)
-stream = ExtResource("8_5vw27")
 autoplay = true
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1844806535]
