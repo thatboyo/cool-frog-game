@@ -255,9 +255,9 @@ collision_enabled = false
 position = Vector2(-226, -27)
 script = ExtResource("1_4ou0f")
 
-[node name="Sprite2D" type="Sprite2D" parent="player" unique_id=465682404]
-position = Vector2(-2.3841858e-06, -1.9073486e-06)
-scale = Vector2(0.011050002, 0.009312495)
+[node name="Sprite2D" type="Sprite2D" parent="player" unique_id=502689775]
+position = Vector2(-1.0000002, 1)
+scale = Vector2(0.010599995, 0.008624999)
 texture = ExtResource("2_4k5bj")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="player" unique_id=1495877867]

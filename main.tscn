@@ -460,13 +460,13 @@ collision_enabled = false
 position = Vector2(-190, -27)
 script = ExtResource("1_h2yge")
 
-[node name="Sprite2D" type="Sprite2D" parent="player" unique_id=465682404]
-position = Vector2(-2.3841858e-06, -1.9073486e-06)
-scale = Vector2(0.011050002, 0.009312495)
+[node name="Sprite2D" type="Sprite2D" parent="player" unique_id=359438073]
+position = Vector2(-10.062496, 1.206994e-06)
+scale = Vector2(0.010450005, 0.0090000015)
 texture = ExtResource("2_1bvp3")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="player" unique_id=1495877867]
-position = Vector2(0, -0.625)
+position = Vector2(-9, 0)
 shape = SubResource("RectangleShape2D_g1omk")
 
 [node name="Camera2D" type="Camera2D" parent="player" unique_id=2031623390]
