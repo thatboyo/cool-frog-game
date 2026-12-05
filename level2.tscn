@@ -16,8 +16,8 @@
 [ext_resource type="Texture2D" uid="uid://dobs4p0qw5b7c" path="res://sprites and stuff/grass.png" id="12_y2jff"]
 [ext_resource type="Texture2D" uid="uid://ch7rojd8nuty" path="res://sprites and stuff/grass-lower@1x.png" id="13_545ku"]
 [ext_resource type="Texture2D" uid="uid://bnulkd3oab1hl" path="res://sprites and stuff/Add a heading.png" id="14_cfvhu"]
-[ext_resource type="AudioStream" uid="uid://xp4qq6lcabqf" path="res://music/8bit-loop-84bpm.mp3" id="15_2x2vu"]
 [ext_resource type="PackedScene" uid="uid://tbm26od1k6mv" path="res://kill.tscn" id="15_sl2u6"]
+[ext_resource type="AudioStream" uid="uid://nla4deoeivul" path="res://8bit-loop-84bpm.wav" id="16_f8ci1"]
 [ext_resource type="PackedScene" uid="uid://d0xr5v4lfwqmi" path="res://dino.tscn" id="16_fug78"]
 [ext_resource type="PackedScene" uid="uid://bd6q6cbymg6wd" path="res://lilypad.tscn" id="17_lh3ue"]
 [ext_resource type="PackedScene" uid="uid://bqjodbw2mgdxx" path="res://fly.tscn" id="20_gxpff"]
@@ -271,9 +271,8 @@ process_callback = 0
 position_smoothing_enabled = true
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="player" unique_id=1704444781]
-stream = ExtResource("15_2x2vu")
+stream = ExtResource("16_f8ci1")
 autoplay = true
-parameters/looping = true
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1844806535]
 position = Vector2(1, 0)

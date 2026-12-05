@@ -18,6 +18,7 @@
 [ext_resource type="PackedScene" uid="uid://d0xr5v4lfwqmi" path="res://dino.tscn" id="12_dg77c"]
 [ext_resource type="Texture2D" uid="uid://dobs4p0qw5b7c" path="res://sprites and stuff/grass.png" id="12_yaehf"]
 [ext_resource type="Texture2D" uid="uid://ch7rojd8nuty" path="res://sprites and stuff/grass-lower@1x.png" id="13_074og"]
+[ext_resource type="AudioStream" uid="uid://bfi2rln4kmb07" path="res://sprites and stuff/chord-pad-ab-major-140bpm.wav" id="15_82xsv"]
 [ext_resource type="PackedScene" uid="uid://bgb25s6p33bhh" path="res://portal.tscn" id="30_portal"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lquwl"]
@@ -477,6 +478,7 @@ position_smoothing_enabled = true
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="player" unique_id=92847256]
 position = Vector2(4, 4)
+stream = ExtResource("15_82xsv")
 autoplay = true
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1844806535]
